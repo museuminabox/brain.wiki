@@ -1,4 +1,4 @@
-Physical Box Assembly - order is important
+**Physical Box Assembly** - _order is important_
 
 Here's a super-fast time-lapse: https://vimeo.com/276447805
 
