@@ -20,7 +20,7 @@
 1. Split rainbow wire:
 * 9x from Pi to progress bar
 * 2x from Pi to amp
-* 5x from Pi to reader
+* 5x from Pi to reader [NOTE: number of wires to reader not finalised yet!]
 
 # PCBs
 
