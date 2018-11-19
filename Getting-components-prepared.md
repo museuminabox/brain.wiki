@@ -6,7 +6,6 @@
 1. Add solder to each of the pins
 1. Loop 2-core wire around solder pins
 1. Solder 2-core wire to Aux Out
-
 1. Trim 2-core audio cable to 12cm lengths
 1. Strip each end of the 2-core audio cable
 1. Solder to Aux Out jack
@@ -17,7 +16,6 @@
 1. Solder 2-core red/black audio wire to speaker pins (check position?)
 
 # Wiring / Shrouds
-
 1. Gather 20x Pi shroud, 6x reader shroud, 9x progress bar shroud
 1. Split rainbow wire:
 * 9x from Pi to progress bar
