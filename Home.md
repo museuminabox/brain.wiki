@@ -6,7 +6,7 @@ Here's a super-fast time-lapse: https://vimeo.com/276447805
 1. Glue in progress bar
 1. Glue Skull together
 1. Attach speaker
-1. Put aux power cable into Pi
+1. Put aux out extension cable into Pi
 1. Attach Pi to base
 1. Attach power extension to back of Skull
 1. Attach speaker to amp (red on the left)
