@@ -29,7 +29,7 @@
 
 ## Progress Bar
 1. Gather shim, PCB, 1x orange LED, 6x yellow LED, 1x big ass green LED, resistor array, resistor
-1. Solder LEDs into PCB, per template on George's desk - pay attention to lengths of LED wires!
+1. Solder LEDs into PCB, per template on George's desk - pay attention to lengths of LED wires! (NOTE: Use a spare box front as a jig to hold the LEDs in the right position as you solder them)
 1. Solder single resistor into PCB (reverse side from LEDs)
 1. Solder resistor array into PCB (reverse side from LEDs)
 1. Test - LED array
