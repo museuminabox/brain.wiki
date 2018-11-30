@@ -27,7 +27,7 @@ Marking status for Q4 2018 build with a ✓
 # PCBs
 
 ## Amp
-1. Hire Adrian's young friend Tom to add capacitors/potensh etc
+1. Hire Adrian's young friend Tom to add capacitors/potensh etc ✓
 
 ## Progress Bar
 1. Gather shim, PCB, 1x orange LED, 6x yellow LED, 1x big ass green LED, resistor array, resistor
