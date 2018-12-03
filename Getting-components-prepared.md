@@ -20,8 +20,8 @@ Marking status for Q4 2018 build with a ✓
 # Wiring / Shrouds
 1. Gather 20x Pi shroud, 6x reader shroud, 9x progress bar shroud
 1. Split rainbow wire:
-* 9x from Pi to progress bar
-* 2x from Pi to amp
+* 9x from Pi to progress bar  ✓
+* 2x from Pi to amp  ✓
 * 5x from Pi to reader [NOTE: number of wires to reader not finalised yet!]
 
 # PCBs
