@@ -35,4 +35,4 @@ OK! That sticker is encoded.
 
 'sticker-write-error.wav'
 
-Oops. That sticker has not been encoded. Please pick it up, wave it around a bit, pop it back down on the Box, and try to write it again.
+Oops. That sticker has not been encoded. Please pick it up, wave it around a bit, pop it back down on the Box, and try again.
