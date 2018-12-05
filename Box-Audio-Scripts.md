@@ -24,3 +24,15 @@ Everything is up to date!
 `updates-failed.wav`
 
 Uh oh. That update didn't work. Is your Box connected to WiFi? Could you please check that again? Just pop the Wi-Fi card on the Box. Sorry!
+
+***
+
+### Suggestions
+
+'sticker-written.wav'
+
+OK! That sticker is encoded. 
+
+'sticker-write-error.wav'
+
+Oops. That sticker has not been encoded. Please pick it up, wave it around a bit, pop it back down on the Box, and try to write it again.
