@@ -40,3 +40,7 @@ Oops. That sticker has not been encoded. Please pick it up, wave it around a bit
 `first-boot-ever-10-seconds.wav`
 
 Hello? Hello! Welcome to your Museum in a Box! See that blue lady? If you put her on top of me, something fun will happen..."
+
+`object-not-recognised.wav`
+
+Hrm. I don't recognise that object. What is it?
