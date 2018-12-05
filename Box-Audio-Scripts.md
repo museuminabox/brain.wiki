@@ -41,6 +41,10 @@ Oops. That sticker has not been encoded. Please pick it up, wave it around a bit
 
 Hello? Hello! Welcome to your Museum in a Box! See that blue lady? If you put her on top of me, something fun will happen..."
 
-`object-not-recognised.wav`
+`object-not-recognised-first-time.wav`
 
 Hrm. I don't recognise that object. What is it?
+
+`object-not-recognised-second-time.wav`
+
+Nope. I still don't know what that is. Perhaps you should check whether it's all set up on the website?
