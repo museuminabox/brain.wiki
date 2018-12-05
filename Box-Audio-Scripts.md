@@ -48,3 +48,7 @@ Hrm. I don't recognise that object. What is it?
 `object-not-recognised-second-time.wav`
 
 Nope. I still don't know what that is. Perhaps you should check whether it's all set up on the website?
+
+`object-not-recognised-any-time-after-that.wav`
+
+Haha. Nope. No idea. 
