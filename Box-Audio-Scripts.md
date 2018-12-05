@@ -36,3 +36,7 @@ OK! That sticker is encoded.
 'sticker-write-error.wav'
 
 Oops. That sticker has not been encoded. Please pick it up, wave it around a bit, pop it back down on the Box, and try again.
+
+'first-boot-ever-10-seconds.wav'
+
+Hello? Hello! Welcome to your Museum in a Box! See that blue lady? If you put her on top of me, something fun will happen..."
