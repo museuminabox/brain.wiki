@@ -29,14 +29,14 @@ Uh oh. That update didn't work. Is your Box connected to WiFi? Could you please 
 
 ### Suggestions
 
-'sticker-written.wav'
+`sticker-written.wav`
 
 OK! That sticker is encoded. 
 
-'sticker-write-error.wav'
+`sticker-write-error.wav`
 
 Oops. That sticker has not been encoded. Please pick it up, wave it around a bit, pop it back down on the Box, and try again.
 
-'first-boot-ever-10-seconds.wav'
+`first-boot-ever-10-seconds.wav`
 
 Hello? Hello! Welcome to your Museum in a Box! See that blue lady? If you put her on top of me, something fun will happen..."
