@@ -7,23 +7,23 @@ OK! Let's get you connected to the internet. Using your phone or computer, look 
 
 `WiFi-works.wav`
 
-Hey! We're online!
+Yay! I'm online!
 
 `WiFi-failed.wav`
 
-Hmm... We don't seem to be online. Did you set up your Wi-Fi ok? Maybe try again?
+Hmm... I can't connect to Wi-Fi. Can you please try again?
 
 `updates-check.wav`
 
-One moment please. Checking to see there are any updates available...
+One moment please. I'm just checking to see there are any updates available...
 
 `updates-ok.wav`
 
-Everything is up to date!
+Excellent. I'm up to date!
 
 `updates-failed.wav`
 
-Uh oh. That update didn't work. Is your Box connected to WiFi? Could you please check that again? Just pop the Wi-Fi card on the Box. Sorry!
+Uh oh. That update didn't work. Am I connected to WiFi? Could you please check on that? Just pop the Wi-Fi card on me and try again. Sorry!
 
 ***
 
@@ -35,7 +35,7 @@ OK! That sticker is encoded.
 
 `sticker-write-error.wav`
 
-Oops. That sticker has not been encoded. Please pick it up, wave it around a bit, pop it back down on the Box, and try again.
+Oops. That sticker has not been encoded. Please pick it up, wave it around a bit, pop it back down on me, then try  to write it again.
 
 `first-boot-ever-10-seconds.wav`
 
