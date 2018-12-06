@@ -16,10 +16,8 @@
 1. Solder 2-core red/black audio wire to speaker pins (check position?)
 
 # Wiring / Shrouds
-1. Gather 20x Pi shroud, 6x reader shroud, 9x progress bar shroud
-1. Split rainbow wire:
-* 11x (which will form 9x from Pi to progress bar + 2x from Pi to amp)
-* 7x from Pi to reader [NOTE: number of wires to reader not finalised yet!]
+1. Gather 20x Pi shroud, 9x progress bar shroud, 8x reader shroud
+1. Split rainbow wire: **11x** (which will form 9x from Pi to progress bar + 2x from Pi to amp) & **7x** from Pi to reader 
 1. Complete as much of the wiring as you can - see [wiring diagram](https://github.com/museuminabox/brain/blob/master/Physical/WiringLoom.png) for 20x to guide you
 
 # PCBs
