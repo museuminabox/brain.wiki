@@ -8,6 +8,7 @@ Here's a super-fast time-lapse: https://vimeo.com/276447805
 1. Glue Skull together, except speaker/pi base
 1. Attach speaker to skull base panel
 1. Put aux out extension cable into Pi
+1. Insert (loaded) SD card into Pi
 1. Attach Pi to base
 1. Attach power extension to back of Skull
 1. Attach speaker to amp (red on the left)
