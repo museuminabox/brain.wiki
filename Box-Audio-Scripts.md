@@ -19,16 +19,30 @@ Yay! I'm online!
 
 Hmm... I can't connect to Wi-Fi. Can you please try again?
 
-`updates-check.wav`
+`updates-content-check.wav`
+`updates-content-check-failed.wav`
+`updates-content-check-found.wav`
+`updates-content-check-notfound.wav`
+`updates-software-check.wav`
+`updates-software-check-failed.wav`
+`updates-software-check-found.wav`
+`updates-software-check-notfound.wav`
+`updates-software-check-complete.wav`
+`updates-software-check-complete-and-restart-needed.wav`
 
 _updated 3 Dec 2019_
 
 1. One moment please. I'll check to see if there's any new content for you.
-1. OK. No updates found. OR Ooh! There's something new. Downloading now.
+1. Hmm. That update check didn't work. Is the Box on WiFi? 
+1. Ooh! There's something new. Downloading now.
+1. No updates found.
 
-1. Next: I'm just checking to see there are any software updates available...
-1. No updates found. You're up to date. OR OK. There's a new version of the software for you. I'll install it.
-1. OK, done. I'll just restart - back in a moment.
+1. Next: I'm just checking to see there are any software updates.
+1. Hmm. That update check didn't work. Is the Box on WiFi? 
+1. There's a new version of the software for you. I'll install it.
+1. Your software is up to date.
+1. Your software has been updated. 
+1. OK, the update is done. I'll just restart - back in a moment.
 
 `updates-ok.wav`
 
