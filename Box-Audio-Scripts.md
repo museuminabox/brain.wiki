@@ -16,12 +16,12 @@ Hmm... I can't connect to Wi-Fi. Can you please try again?
 `updates-check.wav`
 _updated 3 Dec 2019_
 
-1. One moment please. I'll just check to see if there's any new content for you.
-1a. OK. No updates found. OR Ooh! There's something new. Downloading now.
+1. One moment please. I'll check to see if there's any new content for you.
+1. OK. No updates found. OR Ooh! There's something new. Downloading now.
 
-2. One moment please. I'm just checking to see there are any software updates available...
-2a. OK. You're up to date. OR Downloading your update now.
-2b. Right. I need to restart - back in a moment.
+1. Next: I'm just checking to see there are any software updates available...
+1. No updates found. You're up to date. OR OK. There's a new version of the software for you. I'll install it.
+1. OK, done. I'll just restart - back in a moment.
 
 `updates-ok.wav`
 
