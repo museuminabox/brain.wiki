@@ -14,8 +14,14 @@ Yay! I'm online!
 Hmm... I can't connect to Wi-Fi. Can you please try again?
 
 `updates-check.wav`
+_updated 3 Dec 2019_
 
-One moment please. I'm just checking to see there are any updates available...
+1. One moment please. I'll just check to see if there's any new content for you.
+1a. OK. No updates found. OR Ooh! There's something new. Downloading now.
+
+2. One moment please. I'm just checking to see there are any software updates available...
+2a. OK. You're up to date. OR Downloading your update now.
+2b. Right. I need to restart - back in a moment.
 
 `updates-ok.wav`
 
@@ -24,6 +30,12 @@ Excellent. I'm up to date!
 `updates-failed.wav`
 
 Uh oh. That update didn't work. Am I connected to WiFi? Could you please check on that? Just pop the Wi-Fi card on me and try again. Sorry!
+
+box_no_config.wav
+_updated 3 Dec 2019_
+
+Umm... Hi. This box isn't configured, so don't ship it. 
+LOVE YOU BYE.
 
 ***
 
