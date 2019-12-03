@@ -2,8 +2,8 @@ Per: https://github.com/museuminabox/brain/issues/75
 
 box-start.wav
 
-Hi.
-Ready.
+* Hi.
+* Ready.
 
 `configure-wifi.wav`
 
