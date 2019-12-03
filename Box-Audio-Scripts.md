@@ -31,7 +31,7 @@ Excellent. I'm up to date!
 
 Uh oh. That update didn't work. Am I connected to WiFi? Could you please check on that? Just pop the Wi-Fi card on me and try again. Sorry!
 
-box_no_config.wav
+`box_no_config.wav`
 _updated 3 Dec 2019_
 
 Umm... Hi. This box isn't configured, so don't ship it. 
