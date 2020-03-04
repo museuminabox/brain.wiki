@@ -86,3 +86,12 @@ Nope. I still don't know what that is. Perhaps you should check whether it's all
 `object-not-recognised-any-time-after-that.wav`
 
 Haha. Nope. No idea. 
+
+**New scripts 4/03/2020 WIP**
+
+**WiFi:**
+
+captive-portal.wav - Ooh sorry, the wifi network you're trying to connect me to is a bit too complicated. That probably means there's an extra step it's not possible for me to complete. Is there a different network you can put me on? Sorry about this...
+
+wifi-but-no-internet.wav - Hmm ok, I'm on your wifi network but I can't see the internet. Can you please check if you can check a webpage on your phone or computer, for example you might like to peruse museuminabox.org... If that doesn't you might need to connect me to a different network. Last resort suggestion is (and I certainly don't have permission to suggest you do this) is restart your router. But again, we are absolutely not condoning this as correct or recommended behaviour!
+
